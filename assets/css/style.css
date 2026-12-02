@@ -228,3 +228,12 @@ p{margin:0}
   .btn-row{gap:10px}
   .head-in{min-height:64px}
 }
+
+/* акценты этого сайта */
+.hero-tag{background:var(--violet);color:#fff}
+.hero-tag span{opacity:.85}
+.mq{background:var(--violet);color:#12160F}
+.mq i{opacity:.5}
+.nums b{color:var(--violet)}
+.step::before{background:var(--violet)}
+.sym b{color:var(--violet)}
